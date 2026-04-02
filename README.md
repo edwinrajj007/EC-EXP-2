@@ -15,11 +15,19 @@
 
 ## Tabulation
 
+<img width="1080" height="815" alt="image" src="https://github.com/user-attachments/assets/20a18a29-bab4-4b88-9418-15924d42bc6e" />
+
+
+## CALCULATION
+
+<img width="1080" height="1267" alt="image" src="https://github.com/user-attachments/assets/1c0bab3c-ac41-40df-a592-dc7078110007" />
+
+
 ## Graph
 
 <img width="693" height="167" alt="image" src="https://github.com/user-attachments/assets/b1dcf583-cd07-4a28-8aad-9a4a8c82e5d9" />
 
-Practical frequency of Oscillation =
+Practical frequency of Oscillation =588 hz
 
 
-Theoritical Frequency of Oscillation =
+Theoritical Frequency of Oscillation = 159 hz
